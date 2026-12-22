@@ -272,6 +272,7 @@ Jekyll tags for HTML &lt;pre/&gt;; copy content button, unselectable text, and i
 ## Analytics
 
 - [**Analytics**](https://github.com/hendrik91/jekyll-analytics) ★191 (gem: [jekyll-analytics](https://rubygems.org/gems/jekyll-analytics)) by Hendrik Schneider -- adds webtracking easily to your site; supports multiple trackers like Google Analytics, Piwik, etc.
+- [**Privatus Analytics**](https://github.com/Privatus-Analytics/jekyll) (gem: [jekyll-privatus-analytics](https://rubygems.org/gems/jekyll-privatus-analytics)) by Two Phase LLC -- Liquid tags for the Privatus Analytics tracking script, custom events and click maps, with optional automatic injection into every page; the script sets no cookies.
 
 
 ## Comments
