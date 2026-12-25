@@ -252,6 +252,7 @@ Jekyll tags for HTML &lt;pre/&gt;; copy content button, unselectable text, and i
 - [**jekyll-timeline**](https://github.com/jchance/jekyll-timeline) (gem: [jekyll-timeline](https://rubygems.org/gems/jekyll-timeline)) by Jason Chance -- a block tag for rendering styled vertical timelines with icon support, flexible date formatting, and per-event customization.
 - [**jekyll-color-copy-tag**](https://github.com/jchance/jekyll-color-copy-tag) (gem: [jekyll-color-copy-tag](https://rubygems.org/gems/jekyll-color-copy-tag)) by Jason Chance -- a tag for rendering color swatches with copy-to-clipboard functionality using inline SVG, with no JavaScript dependencies.
 - [**Plandalf**](https://github.com/plandalf/jekyll-plandalf) by Plandalf -- Liquid tags that add a Plandalf buy button, checkout or countdown timer to a page. Needs a Plandalf account.
+- [**Grades.com Reviews**](https://github.com/smart-sites/jekyll-grades-reviews) by Grades.com -- Liquid tag that shows Google reviews and reviews from other sites with a Grades.com review widget (badge, carousel, grid or list). Needs a Grades.com account.
 
 
 ## Search Engine Optimization (SEO) & Redirects
